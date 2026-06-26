@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NaKo — Politique de confidentialité</title>
+<style>
+  :root { --yellow:#FFB22C; --bg:#1C1233; --card:#2a1c4d; --text:#F3EEFF; --muted:#CDBDF0; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,Helvetica,Arial,sans-serif; background:var(--bg); color:var(--text); line-height:1.65; }
+  .wrap { max-width:760px; margin:0 auto; padding:40px 22px 80px; }
+  h1 { font-size:2rem; margin:.2em 0; }
+  h2 { color:var(--yellow); margin-top:1.8em; }
+  a { color:var(--yellow); }
+  .brand { color:var(--yellow); font-weight:900; }
+  .muted { color:var(--muted); }
+  table { width:100%; border-collapse:collapse; margin:12px 0; }
+  th, td { text-align:left; padding:10px; border-bottom:1px solid #43356b; vertical-align:top; font-size:.97rem; }
+  th { color:var(--yellow); }
+  footer { margin-top:50px; color:var(--muted); font-size:.9rem; }
+  code { background:#3a2a63; padding:1px 6px; border-radius:6px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="brand">NaKo</p>
+  <h1>Politique de confidentialité</h1>
+  <p class="muted">Dernière mise à jour : 26 juin 2026</p>
+
+  <p>NaKo (« l'application ») aide des groupes de collègues à organiser leurs courses et à suivre qui doit combien. Nous prenons ta vie privée au sérieux : nous ne vendons aucune donnée et nous ne faisons aucun pistage publicitaire. Cette page explique quelles données nous traitons et pourquoi.</p>
+
+  <h2>1. Données que nous traitons</h2>
+  <table>
+    <tr><th>Donnée</th><th>Pourquoi</th></tr>
+    <tr><td>Adresse e-mail et mot de passe</td><td>Créer et sécuriser ton compte (authentification).</td></tr>
+    <tr><td>Nom d'affichage</td><td>T'identifier auprès des membres de ton groupe.</td></tr>
+    <tr><td>Position précise (GPS)</td><td>Uniquement quand tu fais les courses : partager ta position en direct avec ton groupe pour qu'il te suive. Le partage s'arrête avec la tournée.</td></tr>
+    <tr><td>Photos de tickets de caisse</td><td>Lire automatiquement les prix pour les associer aux articles commandés.</td></tr>
+    <tr><td>Commandes, prix et soldes</td><td>Calculer l'ardoise (qui doit combien à qui) dans ton groupe.</td></tr>
+    <tr><td>Jeton de notification push</td><td>T'envoyer les notifications de ton groupe (nouvelle tournée, rappel de remboursement).</td></tr>
+  </table>
+  <p class="muted">Nous ne manipulons aucun paiement : les remboursements se font directement entre vous (Payconiq, Revolut, cash). L'application ne fait que suivre les montants.</p>
+
+  <h2>2. Prestataires (sous-traitants)</h2>
+  <p>Pour faire fonctionner l'application, certaines données sont traitées par des prestataires techniques, uniquement pour les finalités ci-dessus :</p>
+  <table>
+    <tr><th>Prestataire</th><th>Rôle</th><th>Données concernées</th></tr>
+    <tr><td>Supabase</td><td>Hébergement, base de données et authentification</td><td>Compte, groupes, commandes, prix, soldes, jetons push</td></tr>
+    <tr><td>Google (API Gemini)</td><td>Lecture automatique du texte des tickets de caisse</td><td>Photo du ticket que tu envoies</td></tr>
+    <tr><td>Expo (push)</td><td>Acheminement des notifications</td><td>Jeton de notification push</td></tr>
+  </table>
+
+  <h2>3. Suivi et publicité</h2>
+  <p>Aucun. NaKo ne contient aucun SDK publicitaire ni aucun outil de pistage. Tes données ne sont jamais utilisées pour te suivre sur d'autres apps ou sites.</p>
+
+  <h2>4. Conservation</h2>
+  <p>Tes données sont conservées tant que ton compte existe. Sur demande de suppression, ton compte et les données associées sont supprimés sous 30 jours. Les soldes restent visibles pour ton groupe tant que la tournée concernée n'est pas réglée.</p>
+
+  <h2>5. Tes droits</h2>
+  <p>Conformément au RGPD, tu peux demander l'accès, la rectification ou la suppression de tes données, ainsi que la limitation ou la portabilité. Pour exercer ces droits, écris-nous depuis l'e-mail de ton compte.</p>
+
+  <h2>6. Sécurité</h2>
+  <p>Les mots de passe sont gérés et chiffrés par Supabase Auth. L'accès aux données est protégé par des règles de sécurité (RLS) : chacun ne voit que les données de son groupe.</p>
+
+  <h2>7. Enfants</h2>
+  <p>NaKo n'est pas destinée aux personnes de moins de 13 ans.</p>
+
+  <h2>8. Contact</h2>
+  <p>Pour toute question sur cette politique ou tes données : <a href="mailto:dotmodyx@gmail.com?subject=Confidentialit%C3%A9%20NaKo">dotmodyx@gmail.com</a>.</p>
+
+  <p><a href="index.html">← Retour à l'assistance</a></p>
+  <footer>© 2026 NaKo</footer>
+</div>
+</body>
+</html>
